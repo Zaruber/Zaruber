@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Zaruber</h1>
-<h3 align="center">A passionate Cursor developer from Russia</h3>
+<h3 align="center">A vibecoder from Russia</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zaruber&label=Profile%20views&color=0e75b6&style=flat" alt="zaruber" /> </p>
 
