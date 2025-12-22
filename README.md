@@ -13,7 +13,6 @@
 - 📫 мыло **zruber@proton.me**
 - 📫 TG CHAT **[https://t.me/MPZaruber](https://t.me/+5gPz_PCZy1k5MTZh)**
 
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
