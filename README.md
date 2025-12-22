@@ -9,7 +9,8 @@
 
 - 👨‍💻 All of my projects are available at [https://zaruber.github.io/zaruberpage/](https://zaruber.github.io/zaruberpage/)
 
-- 📫 How to reach me **https://t.me/i_we_vibecoders**
+- 📫 телега **https://t.me/i_we_vibecoders**
+- 📫 мыло **zruber@proton.me**
 - 📫 TG CHAT **[https://t.me/MPZaruber](https://t.me/+5gPz_PCZy1k5MTZh)**
 
 <h3 align="left">Connect with me:</h3>
