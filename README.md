@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm Zaruber</h1>
-<h3 align="center">A vibecoder from Russia</h3>
+<h1 align="center">Прив 👋, I'm Zaruber</h1>
+<h3 align="center">вайбкод - Antigravity/Cursor</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zaruber&label=Profile%20views&color=0e75b6&style=flat" alt="zaruber" /> </p>
 
 - 🔭 I’m currently working on **Marketplace analysist**
 
-- 🌱 I’m currently learning **.py**
+- 🌱 I’m currently learning **.py/ai**
 
 - 👨‍💻 All of my projects are available at [https://zaruber.github.io/zaruberpage/](https://zaruber.github.io/zaruberpage/)
 
