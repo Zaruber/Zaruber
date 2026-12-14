@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="Спасибо нейронкам. Без них многое делалось бы очень долго, а с ними можно быстро собирать нужные инструменты, которые упрощают работу.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="Спасибо нейронкам. Без них многое так и осталось бы в заметках «когда-нибудь потом». А с ними идея к вечеру становится инструментом — и у кого-то в работе становится чуть меньше рутины.">
 <defs>
   <radialGradient id="g" cx="50%" cy="120%" r="80%"><stop offset="0" stop-color="#d9a8ff" stop-opacity=".2"/><stop offset="1" stop-color="#d9a8ff" stop-opacity="0"/></radialGradient>
   <style>.s{animation:tw 3s ease-in-out infinite}.s2{animation-delay:1s}.s3{animation-delay:2s}@keyframes tw{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
 </defs>
-<rect x=".5" y=".5" width="839" height="175" rx="19.5" fill="#0d0d0e" stroke="#2c2c30"/>
-<rect x="1" y="1" width="838" height="174" rx="19" fill="url(#g)"/>
+<rect x=".5" y=".5" width="839" height="199" rx="19.5" fill="#0d0d0e" stroke="#2c2c30"/>
+<rect x="1" y="1" width="838" height="198" rx="19" fill="url(#g)"/>
 <g fill="#d9a8ff"><circle class="s" cx="404.0" cy="34" r="3.5"/><circle class="s s2" cx="420.0" cy="34" r="3.5"/><circle class="s s3" cx="436.0" cy="34" r="3.5"/></g>
 <text x="420.0" y="78" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-.5" fill="#f1f1f1">Спасибо нейронкам</text>
-<text x="420.0" y="112" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#a9a9b0">Без них многое делалось бы очень долго. С ними можно быстро</text>
-<text x="420.0" y="136" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#a9a9b0">собирать нужные инструменты, которые упрощают работу.</text>
+<text x="420.0" y="112" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#a9a9b0">Без них многое так и осталось бы в заметках «когда-нибудь потом».</text>
+<text x="420.0" y="137" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#a9a9b0">А с ними идея к вечеру становится инструментом —</text>
+<text x="420.0" y="162" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#a9a9b0">и у кого-то в работе становится чуть меньше рутины.</text>
 </svg>

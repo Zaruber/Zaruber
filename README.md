@@ -46,7 +46,7 @@
 
 <br>
 
-<img src="assets/thanks.svg" width="100%" alt="Спасибо нейронкам. Без них многое делалось бы очень долго, а с ними можно быстро собирать нужные инструменты, которые упрощают работу.">
+<img src="assets/thanks.svg" width="100%" alt="Спасибо нейронкам. Без них многое так и осталось бы в заметках «когда-нибудь потом». А с ними идея к вечеру становится инструментом — и у кого-то в работе становится чуть меньше рутины.">
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=zaruber&label=profile%20views&color=d9a8ff&labelColor=151516&style=flat-square" alt="Просмотры профиля">
