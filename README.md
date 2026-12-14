@@ -1,20 +1,49 @@
-<h1 align="center">Прив 👋, I'm Zaruber</h1>
-<h3 align="center">вайбкод - Antigravity/Cursor/ClaudeCode</h3>
+<a href="https://zaruber.github.io/zaruberpage/"><img src="assets/header.svg" width="100%" alt="Zaruber — инструменты для селлеров Wildberries и Ozon"></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zaruber&label=Profile%20views&color=0e75b6&style=flat" alt="zaruber" /> </p>
-
-- 🔭 I’m currently working on **Marketplace analysist**
-
-- 🌱 I’m currently learning **.py/ai**
-
-- 👨‍💻 All of my projects are available at [https://zaruber.github.io/zaruberpage/](https://zaruber.github.io/zaruberpage/)
-
-- 📫 телега **https://t.me/i_we_vibecoders**
-- 📫 мыло **zruber@proton.me**
-- 📫 TG CHAT **[https://t.me/MPZaruber](https://t.me/+5gPz_PCZy1k5MTZh)**
-
-<p align="left">
+<p>
+  <a href="https://zaruber.github.io/zaruberpage/"><img src="assets/btn-site.svg" width="24%" alt="Все проекты — zaruber.github.io"></a>
+  <a href="https://t.me/i_we_vibecoders"><img src="assets/btn-tg.svg" width="24%" alt="Telegram-канал @i_we_vibecoders"></a>
+  <a href="https://t.me/+5gPz_PCZy1k5MTZh"><img src="assets/btn-chat.svg" width="24%" alt="Чат селлеров в Telegram"></a>
+  <a href="mailto:zruber@proton.me"><img src="assets/btn-mail.svg" width="24%" alt="Почта zruber@proton.me"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+Прив 👋 Я Zaruber, аналитик маркетплейсов из Питера. Делаю расширения, скрипты и сервисы, которые снимают с селлеров, менеджеров и аналитиков ручную работу в кабинетах Wildberries и Ozon. Пишу вайбкодом — Claude Code, Cursor, Antigravity.
+
+<br>
+
+### `01` &nbsp;Проекты
+
+<a href="https://zaruber.github.io/zaruberpage/"><img src="assets/wbin.svg" width="100%" alt="WBin — расширение для браузера: реклама по часам, финотчёты, СПП и цены по регионам, конкуренты и акции Wildberries"></a>
+
+<p>
+  <a href="https://zaruber.github.io/wbin-abtest/"><img src="assets/abtest.svg" width="49%" alt="WBin A/B — A/B-тесты главного фото на WB и Ozon, macOS и Windows"></a>
+  <a href="https://chromewebstore.google.com/detail/dlnddcddplcjnplnomldjmcadknkmabo"><img src="assets/poisk.svg" width="49%" alt="POISK — цены и позиции товаров Ozon и WB по списку артикулов"></a>
+</p>
+<p>
+  <a href="https://zaruber.github.io/wb_finreport_web/"><img src="assets/finreport.svg" width="49%" alt="Финотчёт — прибыль и маржа по артикулам из отчётов WB, Ozon и Яндекс Маркета"></a>
+  <a href="https://github.com/Zaruber/Sheetswbparser"><img src="assets/sheets.svg" width="49%" alt="Sheetswbparser — позиции товаров Wildberries в Google Таблицах"></a>
+</p>
+<p>
+  <a href="https://github.com/Zaruber/WBsina"><img src="assets/wbsina.svg" width="49%" alt="WBsina — конкурентный анализ товаров на Wildberries"></a>
+  <a href="https://zaruber.github.io/ecom_case_gen/"><img src="assets/casegen.svg" width="49%" alt="Генератор кейсов — кейсы по маркетплейсам в едином формате, выгрузка в PNG и PDF"></a>
+</p>
+
+<br>
+
+### `02` &nbsp;Не про маркетплейсы
+
+- [samsung_tvremote_ios_app](https://github.com/Zaruber/samsung_tvremote_ios_app) — пульт для Samsung Smart TV на iPhone
+- [ytget](https://github.com/Zaruber/ytget) — загрузчик видео под macOS
+- [Wilnder](https://wilnder.vercel.app) — бесконечная лента рекомендаций
+- [ohmyanbernic](https://github.com/Zaruber/ohmyanbernic) — веб-панель для Anbernic RG405V через Termux
+- [SheetsTalk](https://github.com/Zaruber/SheetsTalk) — чат на Google Таблицах, просто по приколу
+
+<br>
+
+### `03` &nbsp;Чем пользуюсь
+
+<img src="assets/stack.svg" width="100%" alt="Стек: JavaScript, Python, Swift, HTML / CSS, Chrome Extensions, Apps Script, Figma, Photoshop, Linux, Claude Code, Cursor, Antigravity">
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=zaruber&label=profile%20views&color=d9a8ff&labelColor=151516&style=flat-square" alt="Просмотры профиля">
+</p>
