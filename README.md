@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://zaruber.github.io/zaruberpage/"><img src="assets/btn-site.svg" width="24%" alt="Все проекты — zaruber.github.io"></a>
-  <a href="https://t.me/i_we_vibecoders"><img src="assets/btn-tg.svg" width="24%" alt="Telegram-канал @i_we_vibecoders"></a>
+  <a href="https://t.me/zruber"><img src="assets/btn-tg.svg" width="24%" alt="Telegram @zruber"></a>
   <a href="https://t.me/+5gPz_PCZy1k5MTZh"><img src="assets/btn-chat.svg" width="24%" alt="Чат селлеров в Telegram"></a>
   <a href="mailto:zruber@proton.me"><img src="assets/btn-mail.svg" width="24%" alt="Почта zruber@proton.me"></a>
 </p>
