@@ -7,7 +7,7 @@
   <a href="mailto:zruber@proton.me"><img src="assets/btn-mail.svg" width="24%" alt="Почта zruber@proton.me"></a>
 </p>
 
-Прив 👋 Я Zaruber, аналитик маркетплейсов из Питера. Делаю расширения, скрипты и сервисы, которые снимают с селлеров, менеджеров и аналитиков ручную работу в кабинетах Wildberries и Ozon. Пишу вайбкодом — Claude Code, Cursor, Antigravity.
+Прив 👋 Я Zaruber, аналитик маркетплейсов из Питера. Делаю расширения, скрипты и сервисы, которые снимают с селлеров, менеджеров и аналитиков ручную работу в кабинетах Wildberries и Ozon.
 
 <br>
 
@@ -42,7 +42,11 @@
 
 ### `03` &nbsp;Чем пользуюсь
 
-<img src="assets/stack.svg" width="100%" alt="Стек: JavaScript, Python, Swift, HTML / CSS, Chrome Extensions, Apps Script, Figma, Photoshop, Linux, Claude Code, Cursor, Antigravity">
+<img src="assets/stack.svg" width="100%" alt="Стек: JavaScript, Python, Swift, HTML / CSS, Chrome Extensions, Apps Script, Figma, Photoshop, Linux">
+
+<br>
+
+<img src="assets/thanks.svg" width="100%" alt="Спасибо нейронкам. Без них многое делалось бы очень долго, а с ними можно быстро собирать нужные инструменты, которые упрощают работу.">
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=zaruber&label=profile%20views&color=d9a8ff&labelColor=151516&style=flat-square" alt="Просмотры профиля">
